@@ -1,0 +1,17 @@
+{
+    "media_interarribo_min": 0.6667,
+    "media_entrevista_min": 3,
+    "n_contactos": 2,
+    "n_entrevistadores": 4,
+    "p_acepta": 0.85,
+    "p_vuelve": 0.25,
+    "edad_min": 20,
+    "edad_max": 85,
+    "min_inicio": 0,
+    "min_fin": 360,
+    "max_iteraciones": 100000,
+    "rk4_h": 1.0,
+    "seg_por_unidad_rk4": 8,
+    "iter_desde": 1,
+    "iter_cantidad": 50
+}
